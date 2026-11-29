@@ -4,17 +4,18 @@
 
 # ANTIGRAVITY UNLOCKER
 
-### ⚡ Разблокировка Google Antigravity & Gemini в России и РБ в 1 клик
-**Без глобального VPN • Без смены страны Google-аккаунта • С живым мониторингом отклика**
+### ⚡ Разблокировка Google Antigravity, Gemini & Google Flow (Veo) в России и РБ в 1 клик
+**Без глобального VPN • Windows & macOS (M1–M4 / Intel) • С живым мониторингом отклика**
 
-[![Платформа](https://img.shields.io/badge/Windows-10_%E2%80%A2_11_(x64)-0078D4?style=flat-square&logo=windows&logoColor=white)](#-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82)
+[![Windows](https://img.shields.io/badge/Windows-10_%E2%80%A2_11_(x64)-0078D4?style=flat-square&logo=windows&logoColor=white)](#-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82)
+[![macOS](https://img.shields.io/badge/macOS-Apple_Silicon_%E2%80%A2_Intel-111111?style=flat-square&logo=apple&logoColor=white)](#-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9-%D1%81%D1%82%D0%B0%D1%80%D1%82)
 [![Сеть](https://img.shields.io/badge/%D0%A1%D0%B5%D1%82%D1%8C-VPN_%D0%BD%D0%B5_%D0%BD%D1%83%D0%B6%D0%B5%D0%BD-2ea44f?style=flat-square&logo=shield&logoColor=white)](#-%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82)
-[![Совместимость](https://img.shields.io/badge/TUN_VPN-%D0%9F%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C-8A2BE2?style=flat-square)](#-%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%B2)
 [![Telegram](https://img.shields.io/badge/Telegram-@antigravityunlocker-2AABEE?style=flat-square&logo=telegram&logoColor=white)](https://t.me/antigravityunlocker)
 
 <br/>
 
-[![Скачать AGUNLOCKER.exe](https://img.shields.io/badge/%E2%AC%87_%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC-AGUNLOCKER.EXE-4F46E5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER.exe)
+[![Скачать для Windows](https://img.shields.io/badge/%E2%AC%87_WINDOWS-AGUNLOCKER.EXE-4F46E5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER.exe)
+[![Скачать для macOS](https://img.shields.io/badge/%E2%AC%87_MACOS-AGUNLOCKER--MACOS.ZIP-18181B?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER-macOS.zip)
 [![Получить ключ в Telegram](https://img.shields.io/badge/%E2%9C%88_%D0%9F%D0%9E%D0%9B%D0%A3%D0%A7%D0%98%D0%A2%D0%AC_%D0%9A%D0%9B%D0%AE%D0%A7_(5%D1%87_%D0%91%D0%95%D0%A1%D0%9F%D0%9B%D0%90%D0%A2%D0%9D%D0%9E)-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/antigravityunlocker)
 
 <p align="center">
@@ -61,14 +62,19 @@
 
 ## 🚀 Быстрый старт
 
-1. Скачайте готовый лаунчер **[`AGUNLOCKER.exe`](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER.exe)** (установка не требуется, один портативный файл ~190 КБ).
+### 🪟 Windows (10 / 11 x64)
+1. Скачайте готовый лаунчер **[`AGUNLOCKER.exe`](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER.exe)** (установка не требуется, один портативный файл ~210 КБ).
 2. Откройте Telegram-канал **[t.me/antigravityunlocker](https://t.me/antigravityunlocker)** и скопируйте **бесплатный пробный ключ на 5 часов** (или оформите подписку).
-3. Запустите `AGUNLOCKER.exe`, нажмите **«Вставить»** и кнопку **«Активировать и запустить»**.
-4. Antigravity откроется автоматически, а окно анлокера переключится в режим **живого мониторинга** отклика серверов Google.
+3. Запустите `AGUNLOCKER.exe`, нажмите **«Вставить»** и выберите **«Активировать и запустить»** (или **«Открыть Google Flow (Veo)»**).
 
 > [!TIP]
 > **Уведомление Windows SmartScreen:**  
-> При первом запуске Windows может показать стандартное окно фильтра SmartScreen для новых утилит без цифровой подписи Microsoft. Нажмите **«Подробнее» → «Выполнить в любом случае»**.
+> При первом запуске нажмите **«Подробнее» → «Выполнить в любом случае»**.
+
+### 🍎 macOS (MacBook Air / Pro — Apple Silicon M1–M4 и Intel)
+1. Скачайте и распакуйте архив **[`AGUNLOCKER-macOS.zip`](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER-macOS.zip)**.
+2. Для первого запуска кликните **правой кнопкой мыши (Control + клик)** по файлу **`Первый запуск (macOS).command` → «Открыть»** (автоматически снимет карантин Gatekeeper и запустит **`Antigravity Unlocker.app`**). В дальнейшем можно запускать само приложение `Antigravity Unlocker.app` обычным двойным кликом или перетащить его в `/Applications`.
+3. Вставьте ключ подписки из **[t.me/antigravityunlocker](https://t.me/antigravityunlocker)** и нажмите **«Запустить Antigravity»** или **«Открыть Google Flow (Veo)»**.
 
 ---
 
