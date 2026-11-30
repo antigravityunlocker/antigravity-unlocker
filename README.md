@@ -72,9 +72,10 @@
 > При первом запуске нажмите **«Подробнее» → «Выполнить в любом случае»**.
 
 ### 🍎 macOS (MacBook Air / Pro — Apple Silicon M1–M4 и Intel)
-1. Скачайте и распакуйте архив **[`AGUNLOCKER-macOS.zip`](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER-macOS.zip)**.
-2. Для первого запуска кликните **правой кнопкой мыши (Control + клик)** по файлу **`Первый запуск (macOS).command` → «Открыть»** (автоматически снимет карантин Gatekeeper и запустит **`Antigravity Unlocker.app`**). В дальнейшем можно запускать само приложение `Antigravity Unlocker.app` обычным двойным кликом или перетащить его в `/Applications`.
-3. Вставьте ключ подписки из **[t.me/antigravityunlocker](https://t.me/antigravityunlocker)** и нажмите **«Запустить Antigravity»** или **«Открыть Google Flow (Veo)»**.
+1. Убедитесь, что у вас уже установлено официальное приложение **Google Antigravity** (`Antigravity.app`) в папке **Программы (`/Applications`)**.
+2. Скачайте и распакуйте архив **[`AGUNLOCKER-macOS.zip`](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER-macOS.zip)**.
+3. Для первого запуска кликните **правой кнопкой мыши (Control + клик)** по файлу **`Start_macOS.command` → «Открыть»** (снимет карантин Gatekeeper, подпишет локально под Apple Silicon / Intel и запустит **`Antigravity Unlocker.app`**). В дальнейшем можно запускать `Antigravity Unlocker.app` обычным двойным кликом.
+4. Вставьте ключ подписки из **[t.me/antigravityunlocker](https://t.me/antigravityunlocker)** и нажмите **«Запустить Antigravity»** или **«Открыть Google Flow (Veo)»**.
 
 ---
 
