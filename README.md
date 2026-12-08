@@ -32,7 +32,7 @@
 
 ## 💡 Что это такое
 
-**Antigravity Unlocker (`1-Click Fixer`)** — удобный графический лаунчер для Windows, который полностью устраняет региональные блокировки и ошибки доступа (**`Sorry, this account is ineligible to use Antigravity`**, **`Location not supported`**, **`Error 403`**, **`ERR_NO_SUPPORTED_PROXIES`**, бесконечный **`Working`**) в **Google Antigravity**, **Antigravity IDE**, **Gemini** и **Antigravity CLI (`agy`)**.
+**Antigravity Unlocker (`1-Click Fixer`)** — удобный графический лаунчер для **Windows и macOS**, который устраняет региональные блокировки и ошибки доступа (**`Sorry, this account is ineligible to use Antigravity`**, **`Your current account is not eligible`**, **`Location not supported`**, **`Sign-in failed while exchanging authorization code`**, **`Error 403`**, **`ERR_NO_SUPPORTED_PROXIES`**, бесконечный **`Working`** / **`Loading`**) в **Google Antigravity**, **Antigravity IDE**, **Google Flow (Veo 3)**, **Gemini** и **Antigravity CLI (`agy`)** в России (РФ) и Беларуси (РБ).
 
 Вам **больше не нужно**:
 - Менять страну своего основного Google-аккаунта или регистрировать зарубежные почты;
@@ -143,6 +143,18 @@
 <div align="center">
 
 **Официальный канал, обновления и ключи доступа:**  
-### [✈ t.me/antigravityunlocker](https://t.me/antigravityunlocker)
+### [✈ t.me/antigravityunlocker](https://t.me/antigravityunlocker) • [🤖 Бот автовыдачи @agunlockerbot](https://t.me/agunlockerbot)
 
 </div>
+
+<br/>
+
+<details>
+<summary>🔍 Поддерживаемые ошибки и запросы (RU / EN)</summary>
+
+- **Google Antigravity в России и Беларуси (РФ / РБ):** как запустить Google Antigravity в России без VPN, обход блокировки Antigravity, Antigravity не работает в РФ, Antigravity фиксатор, Antigravity unlocker Windows 10 / 11 и macOS (Apple Silicon M1, M2, M3, M4, Intel).
+- **Ошибки входа и региона:** `Sorry, this account is ineligible to use Antigravity`, `Your current account is not eligible for Antigravity`, `Location not supported`, `Region not available`, `Sign-in failed while exchanging authorization code`, `Error 403 Forbidden`, `ERR_NO_SUPPORTED_PROXIES`, `Post v1internal:loadCodeAssist EOF`, бесконечная загрузка `Working` / `Loading` в Antigravity IDE.
+- **Сервисы и инструменты:** Google Antigravity 2.0, Antigravity IDE, Antigravity CLI (`agy`), Google Flow, Google Veo / Veo 3 в России без VPN, Gemini Pro / Ultra / Google AI One, Gemini Code Assist, локальный прокси-релей для Antigravity, работа поверх TUN VPN (Hiddify, v2rayN, AmneziaVPN, Clash, WireGuard).
+- **English queries:** `google antigravity bypass`, `antigravity unlocker`, `antigravity russia fix`, `antigravity account is ineligible fix`, `antigravity location not supported`, `antigravity macos proxy`, `google flow veo bypass without vpn`, `antigravity ide proxy launcher`.
+
+</details>
