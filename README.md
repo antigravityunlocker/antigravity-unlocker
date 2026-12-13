@@ -12,6 +12,11 @@
 [![Сеть](https://img.shields.io/badge/%D0%A1%D0%B5%D1%82%D1%8C-VPN_%D0%BD%D0%B5_%D0%BD%D1%83%D0%B6%D0%B5%D0%BD-2ea44f?style=flat-square&logo=shield&logoColor=white)](#-%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82)
 [![Telegram](https://img.shields.io/badge/Telegram-@antigravityunlocker-2AABEE?style=flat-square&logo=telegram&logoColor=white)](https://t.me/antigravityunlocker)
 
+**[Открыть каталог и поддержку →](https://t.me/agunlockerbot?start=github_readme) · [Подписаться на обновления →](https://t.me/antigravityunlocker)**
+
+В боте можно сравнить тарифы Antigravity Unlocker и Claude Unlocker, найти купленные ключи и задать вопрос по установке.<br/>
+В канале публикуем новые версии для Windows и macOS и промокоды.
+
 <br/>
 
 [![Скачать для Windows](https://img.shields.io/badge/%E2%AC%87_WINDOWS-AGUNLOCKER.EXE-4F46E5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/antigravityunlocker/antigravity-unlocker/releases/latest/download/AGUNLOCKER.exe)
